@@ -1,0 +1,31 @@
+{
+    "myBudget":[
+        {
+            "title": "Rent",
+            "budget": 1400
+        },
+        {
+            "title": "College Fee",
+            "budget": 1500
+        },
+        {
+            "title": "Grocerries",
+            "budget": 50
+        },
+        {
+            "title": "Food Order",
+            "budget": 200
+        },
+        {
+            "title": "Gym",
+            "budget": 100
+        },
+        {
+            "title": "Trips",
+            "budget": 500
+        },
+        {
+            "title": "Savings",
+            "budget": 2000
+        }
+]}

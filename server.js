@@ -4,22 +4,7 @@ const port = 3000;
 
 app.use('/', express.static('public'));
 
-const budget = {
-    myBudget:[
-{
-    title: 'Accessories',
-    budget: 890
-},
-{
-    title: 'College Fee',
-    budget: 2500
-},
-{
-    title: 'Grocerries',
-    budget: 190
-},
-
-]};
+const budget = require('./data.json');
 
 app.get('/hello', (req, res) => {
    res.send("Hello world!"); 
